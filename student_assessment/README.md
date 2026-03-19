@@ -1,89 +1,89 @@
-# Student Assessment App
+# Aplikasi Penilaian Siswa
 
-A Flutter application demonstrating grade assessment and food rating evaluation using conditional logic and state management.
+Aplikasi Flutter yang mendemonstrasikan penilaian nilai dan evaluasi rating makanan menggunakan logika kondisional dan manajemen state.
 
-## Features
+## Fitur
 
-- Display student grades with corresponding ratings
-- Evaluate food quality with ratings
-- Dynamic UI updates using StatefulWidget
-- Material Design UI with custom theming
-- Refresh button to reset values
+- Tampilkan nilai siswa dengan rating terkait
+- Evaluasi kualitas makanan dengan rating
+- Update UI dinamis menggunakan StatefulWidget
+- UI Material Design dengan tema kustom
+- Tombol refresh untuk reset nilai
 
-## Project Structure
+## Struktur Proyek
 
 ```
 lib/
-└── main.dart          # Main application with assessment display
+└── main.dart          # Aplikasi utama dengan tampilan penilaian
 ```
 
-## Getting Started
+## Memulai
 
-### Prerequisites
-- Flutter SDK installed (v3.0 or higher)
-- Dart SDK included with Flutter
+### Prasyarat
+- Flutter SDK terpasang (v3.0 atau lebih tinggi)
+- Dart SDK disertakan dengan Flutter
 
-### Installation & Setup
+### Setup & Instalasi
 
-1. **Clone the repository:**
+1. **Clone repository:**
    ```bash
    git clone <repository-url>
    cd student_assessment
    ```
 
-2. **Install dependencies:**
+2. **Install dependensi:**
    ```bash
    flutter pub get
    ```
 
-3. **Run the application:**
+3. **Jalankan aplikasi:**
    ```bash
    flutter run
    ```
 
-## Grading System
+## Sistem Penilaian
 
-| Grade | Score Range |
-|-------|-------------|
-| A     | 91-100      |
-| B     | 81-90       |
-| C     | 71-80       |
-| D     | 61-70       |
-| E     | 51-60       |
+| Nilai | Rentang Skor |
+|-------|---------------|
+| A     | 91-100       |
+| B     | 81-90        |
+| C     | 71-80        |
+| D     | 61-70        |
+| E     | 51-60        |
 
-## Food Rating System
+## Sistem Rating Makanan
 
-| Rating        | Grade |
-|---------------|-------|
-| Sangat Enak   | A     |
-| Enak          | B     |
-| Cukup         | C     |
-| Kurang        | D     |
-| Belajar Dulu  | E     |
+| Rating       | Nilai |
+|--------------|-------|
+| Sangat Enak  | A     |
+| Enak         | B     |
+| Cukup        | C     |
+| Kurang       | D     |
+| Belajar Dulu | E     |
 
-## Code Example
+## Contoh Kode
 
 ```dart
 if (nilai >= 91 && nilai <= 100) {
   return "A";
 } else if (nilai >= 81 && nilai <= 90) {
   return "B";
-} // ... more conditions
+} // ... kondisi lainnya
 ```
 
-## Technologies Used
+## Teknologi Digunakan
 
-- **Flutter** - UI framework
-- **Dart** - Programming language
-- **Material Design** - Design system with Deep Purple theme
-- **StatefulWidget** - State management
+- **Flutter** - Framework UI
+- **Dart** - Bahasa pemrograman
+- **Material Design** - Sistem desain dengan tema Deep Purple
+- **StatefulWidget** - Manajemen state
 
-## Resources
+## Sumber Daya
 
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [State Management in Flutter](https://docs.flutter.dev/data-and-backend/state-mgmt/intro)
+- [Dokumentasi Flutter](https://docs.flutter.dev/)
+- [State Management di Flutter](https://docs.flutter.dev/data-and-backend/state-mgmt/intro)
 - [Material Design](https://material.io/)
 
-## License
+## Lisensi
 
-This project is open source.
+Proyek ini bersifat open source.

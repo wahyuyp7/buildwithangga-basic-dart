@@ -1,160 +1,160 @@
-# BuildWithAngga - Basic Dart & Flutter Learning Projects
+# BuildWithAngga - Proyek Pembelajaran Dart & Flutter Dasar
 
-A comprehensive collection of Dart and Flutter learning projects from the BuildWithAngga course. This repository contains fundamental programming concepts in Dart and interactive Flutter applications.
+Koleksi lengkap proyek pembelajaran Dart dan Flutter dari kursus BuildWithAngga. Repository ini berisi konsep pemrograman fundamental dalam Dart dan aplikasi Flutter interaktif.
 
-## 📁 Repository Structure
+## 📁 Struktur Repository
 
-### Dart Fundamentals (`*.dart` files)
-Learning files covering core Dart programming concepts:
+### Fundamental Dart (`*.dart` files)
+File pembelajaran yang mencakup konsep pemrograman Dart inti:
 
-- **Basic Concepts**
-  - `fungsi.dart` - Functions and methods
-  - `class.dart` - Class definition and instantiation
-  - `operator.dart` - Arithmetic and comparison operators
+- **Konsep Dasar**
+  - `fungsi.dart` - Fungsi dan metode
+  - `class.dart` - Definisi dan instansiasi class
+  - `operator.dart` - Operator aritmatika dan perbandingan
   
-- **Control Flow**
-  - `if_else.dart` - Conditional statements
-  - `ternary_operator.dart` - Ternary and null coalescing operators
-  - `do_while_looping.dart` - Do-while loops
-  - `for_looping.dart` - For loops
-  - `while_looping.dart` - While loops
+- **Kontrol Alur**
+  - `if_else.dart` - Pernyataan kondisional
+  - `ternary_operator.dart` - Operator ternary dan null coalescing
+  - `do_while_looping.dart` - Loop do-while
+  - `for_looping.dart` - Loop for
+  - `while_looping.dart` - Loop while
 
-- **Data Structures**
-  - `list.dart` - List operations and methods
-  - `map.dart` - Map/Dictionary usage
+- **Struktur Data**
+  - `list.dart` - Operasi dan metode list
+  - `map.dart` - Penggunaan map/dictionary
   
-- **Advanced OOP**
-  - `abstract.dart` - Abstract classes and methods
-  - `inheritance.dart` - Class inheritance
-  - `mixin.dart` - Mixins for code reuse
+- **OOP Lanjutan**
+  - `abstract.dart` - Class dan metode abstrak
+  - `inheritance.dart` - Pewarisan class
+  - `mixin.dart` - Mixin untuk reuse kode
 
-- **Functional Programming**
-  - `arrow_function.dart` - Arrow function syntax (=>)
+- **Pemrograman Fungsional**
+  - `arrow_function.dart` - Sintaks arrow function (=>)
   
-- **Asynchronous Programming**
-  - `asyschronous.dart` - Async/await patterns
-  - `syschronous.dart` - Synchronous execution
+- **Pemrograman Asinkron**
+  - `asyschronous.dart` - Pola async/await
+  - `syschronous.dart` - Eksekusi sinkron
 
-- **Challenges**
-  - `challanges.dart` - Challenge 1: Restaurant data structure
-  - `challanges2.dart` - Challenge 2: Geometry calculations
-  - `challanges3.dart` - Challenge 3: Grade assessment logic
-  - `challanges4.dart` - Challenge 4: Pattern printing
-  - `challanges5.dart` - Challenge 5: E-Wallet system
-  - `challanges6.dart` - Challenge 6: Async countdown
+- **Tantangan**
+  - `challanges.dart` - Tantangan 1: Struktur data restoran
+  - `challanges2.dart` - Tantangan 2: Perhitungan geometri
+  - `challanges3.dart` - Tantangan 3: Logika penilaian nilai
+  - `challanges4.dart` - Tantangan 4: Pencetakan pola
+  - `challanges5.dart` - Tantangan 5: Sistem e-wallet
+  - `challanges6.dart` - Tantangan 6: Countdown asinkron
 
-### Flutter Projects
+### Proyek Flutter
 
-#### 1. **bank_app** - Banking Application
-A practical application demonstrating state management and UI components.
-- Display account information
-- Check balance
-- Transfer funds
-- Modern Material Design UI
+#### 1. **bank_app** - Aplikasi Perbankan
+Aplikasi praktis yang mendemonstrasikan manajemen state dan komponen UI.
+- Tampilkan informasi rekening
+- Cek saldo
+- Transfer dana
+- UI Material Design modern
 
-[View Details →](./bank_app/README.md)
+[Lihat Detail →](./bank_app/README.md)
 
-#### 2. **dropdowns** - Dropdown Selection
-Learn dropdown widget implementation and state management.
-- DropdownButton widget
-- State updates
-- Event handling
+#### 2. **dropdowns** - Seleksi Drop-down
+Pelajari implementasi widget dropdown dan manajemen state.
+- Widget DropdownButton
+- Update state
+- Penanganan event
 
-[View Details →](./dropdowns/README.md)
+[Lihat Detail →](./dropdowns/README.md)
 
-#### 3. **restaurant_list** - Restaurant Information Display
-Display restaurant data using ListView and data structures.
-- Menu listing
-- Restaurant information
-- Dynamic list rendering
+#### 3. **restaurant_list** - Tampilan Informasi Restoran
+Tampilkan data restoran menggunakan ListView dan struktur data.
+- Daftar menu
+- Informasi restoran
+- Rendering list dinamis
 
-[View Details →](./restaurant_list/README.md)
+[Lihat Detail →](./restaurant_list/README.md)
 
-#### 4. **student_assessment** - Grade Assessment App
-Evaluate student grades and food ratings.
-- Grade calculation
-- Conditional logic
-- UI state management
+#### 4. **student_assessment** - Aplikasi Penilaian Nilai
+Nilai nilai siswa dan rating makanan.
+- Perhitungan nilai
+- Logika kondisional
+- Manajemen state UI
 
-[View Details →](./student_assessment/README.md)
+[Lihat Detail →](./student_assessment/README.md)
 
-## 🚀 Getting Started
+## 🚀 Memulai
 
-### Prerequisites
-- **Dart SDK** (v2.17 or higher)
-- **Flutter SDK** (v3.0 or higher)
-- **IDEs**: VS Code, Android Studio, or IntelliJ IDEA
+### Prasyarat
+- **Dart SDK** (v2.17 atau lebih tinggi)
+- **Flutter SDK** (v3.0 atau lebih tinggi)
+- **IDE**: VS Code, Android Studio, atau IntelliJ IDEA
 
-### Setup Instructions
+### Instruksi Setup
 
-#### For Dart Files
+#### Untuk File Dart
 ```bash
-# Run any individual Dart file
+# Jalankan file Dart individual
 dart bin/fungsi.dart
 ```
 
-#### For Flutter Projects
+#### Untuk Proyek Flutter
 ```bash
 # Clone repository
 git clone <repository-url>
 cd buildwithangga-basic-dart
 
-# Navigate to project
-cd bank_app  # or any other Flutter project
+# Navigasi ke proyek
+cd bank_app  # atau proyek Flutter lainnya
 
-# Get dependencies
+# Dapatkan dependensi
 flutter pub get
 
-# Run the app
+# Jalankan aplikasi
 flutter run
 ```
 
-## 📚 Learning Outcomes
+## 📚 Hasil Pembelajaran
 
-By exploring this repository, you'll learn:
-- ✅ Dart fundamentals and OOP concepts
-- ✅ Flutter widget system and layouts
-- ✅ State management in Flutter
-- ✅ Material Design principles
-- ✅ Async/await patterns
-- ✅ Best practices in mobile development
+Dengan menjelajahi repository ini, Anda akan belajar:
+- ✅ Fundamental Dart dan konsep OOP
+- ✅ Sistem widget Flutter dan layout
+- ✅ Manajemen state di Flutter
+- ✅ Prinsip Material Design
+- ✅ Pola async/await
+- ✅ Best practice dalam pengembangan mobile
 
-## 📖 Resources
+## 📖 Sumber Daya
 
-- [Dart Official Documentation](https://dart.dev/guides)
-- [Flutter Official Documentation](https://docs.flutter.dev/)
-- [Material Design Guidelines](https://material.io/)
-- [BuildWithAngga Course](https://buildwithangga.com/)
+- [Dokumentasi Dart Official](https://dart.dev/guides)
+- [Dokumentasi Flutter Official](https://docs.flutter.dev/)
+- [Panduan Material Design](https://material.io/)
+- [Kursus BuildWithAngga](https://buildwithangga.com/)
 
-## 🔧 Technologies Used
+## 🔧 Teknologi Digunakan
 
-- **Dart** - Programming language
-- **Flutter** - UI framework
-- **Material Design** - Design system
-- **Null Safety** - Type safety features
+- **Dart** - Bahasa pemrograman
+- **Flutter** - Framework UI
+- **Material Design** - Sistem desain
+- **Null Safety** - Fitur keamanan tipe
 
-## 📝 Code Quality
+## 📝 Kualitas Kode
 
-All code has been reviewed and fixed for:
-- ✅ Proper naming conventions
-- ✅ Correct syntax and logic
-- ✅ Best practices compliance
-- ✅ Type safety and null handling
+Semua kode telah direview dan diperbaiki untuk:
+- ✅ Konvensi naming yang tepat
+- ✅ Sintaks dan logika yang benar
+- ✅ Kepatuhan best practice
+- ✅ Keamanan tipe dan null handling
 
-## 📄 License
+## 📄 Lisensi
 
-This project is open source and available under the MIT License.
+Proyek ini adalah open source dan tersedia di bawah Lisensi MIT.
 
-## 🤝 Contributing
+## 🤝 Kontribusi
 
-This is a learning repository. Feel free to fork, modify, and use it for educational purposes.
+Ini adalah repository pembelajaran. Silakan fork, modifikasi, dan gunakan untuk keperluan pendidikan.
 
-## 👤 Author
+## 👤 Penulis
 
-Created for educational purposes as part of the BuildWithAngga learning curriculum.
+Dibuat untuk tujuan pendidikan sebagai bagian dari kurikulum pembelajaran BuildWithAngga.
 
 ---
 
-**Last Updated:** March 2026  
-**Version:** 1.0.0
+**Terakhir Diperbarui:** Maret 2026  
+**Versi:** 1.0.0
 

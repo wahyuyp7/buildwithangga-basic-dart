@@ -1,64 +1,64 @@
-# Dropdown Widget Demo
+# Demo Widget Dropdown
 
-A Flutter application demonstrating the use of dropdown menus (DropdownButton) for selecting options from a list.
+Aplikasi Flutter yang mendemonstrasikan penggunaan menu dropdown (DropdownButton) untuk memilih opsi dari sebuah daftar.
 
-## Features
+## Fitur
 
-- Dropdown selection with predefined options
-- Display selected option in real-time
-- Responsive UI with Material Design
-- Dynamic state management using StatefulWidget
+- Seleksi dropdown dengan opsi yang telah ditentukan
+- Tampilkan opsi yang dipilih secara real-time
+- UI responsif dengan Material Design
+- Manajemen state dinamis menggunakan StatefulWidget
 
-## Project Structure
+## Struktur Proyek
 
 ```
 lib/
-└── main.dart          # Main application with dropdown widget
+└── main.dart          # Aplikasi utama dengan widget dropdown
 ```
 
-## Getting Started
+## Memulai
 
-### Prerequisites
-- Flutter SDK installed (v3.0 or higher)
-- Dart SDK included with Flutter
+### Prasyarat
+- Flutter SDK terpasang (v3.0 atau lebih tinggi)
+- Dart SDK disertakan dengan Flutter
 
-### Installation & Setup
+### Setup & Instalasi
 
-1. **Clone the repository:**
+1. **Clone repository:**
    ```bash
    git clone <repository-url>
    cd dropdowns
    ```
 
-2. **Install dependencies:**
+2. **Install dependensi:**
    ```bash
    flutter pub get
    ```
 
-3. **Run the application:**
+3. **Jalankan aplikasi:**
    ```bash
    flutter run
    ```
 
-## How It Works
+## Cara Kerjanya
 
-The application displays a dropdown menu with three options:
-- Option 1
-- Option 2
-- Option 3
+Aplikasi menampilkan menu dropdown dengan tiga opsi:
+- Opsi 1
+- Opsi 2
+- Opsi 3
 
-When an option is selected, the UI updates to display the selection using `setState()`.
+Ketika opsi dipilih, UI diperbarui untuk menampilkan pilihan menggunakan `setState()`.
 
-## Code Example
+## Contoh Kode
 
 ```dart
 DropdownButton<String>(
   value: _selectedOption,
   onChanged: _handleOptionChange,
   items: <String>[
-    'Option 1',
-    'Option 2',
-    'Option 3',
+    'Opsi 1',
+    'Opsi 2',
+    'Opsi 3',
   ].map<DropdownMenuItem<String>>((String value) {
     return DropdownMenuItem<String>(
       value: value,
@@ -68,17 +68,17 @@ DropdownButton<String>(
 )
 ```
 
-## Technologies Used
+## Teknologi Digunakan
 
-- **Flutter** - UI framework
-- **Dart** - Programming language
-- **Material Design** - Design system
+- **Flutter** - Framework UI
+- **Dart** - Bahasa pemrograman
+- **Material Design** - Sistem desain
 
-## Resources
+## Sumber Daya
 
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [DropdownButton Widget](https://api.flutter.dev/flutter/material/DropdownButton-class.html)
+- [Dokumentasi Flutter](https://docs.flutter.dev/)
+- [Widget DropdownButton](https://api.flutter.dev/flutter/material/DropdownButton-class.html)
 
-## License
+## Lisensi
 
-This project is open source.
+Proyek ini bersifat open source.

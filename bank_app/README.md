@@ -1,50 +1,50 @@
-# Bank Account App
+# Aplikasi Rekening Bank
 
-A Flutter application that demonstrates banking account management functionality, including displaying account information, checking balance, and performing transfers.
+Aplikasi Flutter yang mendemonstrasikan fungsionalitas manajemen rekening bank, termasuk menampilkan informasi akun, mengecek saldo, dan melakukan transfer.
 
-## Features
+## Fitur
 
-- Display user account information (name, bank, balance)
-- Check account balance
-- Transfer money functionality
-- Withdraw money from account
-- Update account details via floating action button
+- Tampilkan informasi akun pengguna (nama, bank, saldo)
+- Cek saldo akun
+- Fungsionalitas transfer uang
+- Tarik uang dari akun
+- Update detail akun melalui floating action button
 
-## Project Structure
+## Struktur Proyek
 
 ```
 lib/
-├── main.dart          # Main application entry and UI
-└── RekeningBank       # Bank account class model
+├── main.dart          # Entry dan UI aplikasi utama
+└── RekeningBank       # Model class rekening bank
 ```
 
-## Getting Started
+## Memulai
 
-### Prerequisites
-- Flutter SDK installed (v3.0 or higher)
-- Dart SDK included with Flutter
+### Prasyarat
+- Flutter SDK terpasang (v3.0 atau lebih tinggi)
+- Dart SDK disertakan dengan Flutter
 
-### Installation & Setup
+### Setup & Instalasi
 
-1. **Clone the repository:**
+1. **Clone repository:**
    ```bash
    git clone <repository-url>
    cd bank_app
    ```
 
-2. **Install dependencies:**
+2. **Install dependensi:**
    ```bash
    flutter pub get
    ```
 
-3. **Run the application:**
+3. **Jalankan aplikasi:**
    ```bash
    flutter run
    ```
 
-## Code Examples
+## Contoh Kode
 
-### Creating a Bank Account
+### Membuat Rekening Bank
 ```dart
 RekeningBank account = RekeningBank(
   namaPemilik: 'John Doe',
@@ -53,23 +53,23 @@ RekeningBank account = RekeningBank(
 );
 ```
 
-### Checking Balance
+### Mengecek Saldo
 ```dart
-account.cekSaldo();  // Prints: Saldo saat ini: Rp 1000000
+account.cekSaldo();  // Output: Saldo saat ini: Rp 1000000
 ```
 
-## Technologies Used
+## Teknologi Digunakan
 
-- **Flutter** - UI framework
-- **Dart** - Programming language
-- **Material Design** - Design system
+- **Flutter** - Framework UI
+- **Dart** - Bahasa pemrograman
+- **Material Design** - Sistem desain
 
-## Resources
+## Sumber Daya
 
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [Dart Language Guide](https://dart.dev/guides)
+- [Dokumentasi Flutter](https://docs.flutter.dev/)
+- [Panduan Bahasa Dart](https://dart.dev/guides)
 - [Material Design](https://material.io/)
 
-## License
+## Lisensi
 
-This project is open source.
+Proyek ini bersifat open source.

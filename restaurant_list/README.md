@@ -1,69 +1,69 @@
-# Restaurant List App
+# Aplikasi Daftar Restoran
 
-A Flutter application demonstrating how to display restaurant information and menu items using ListView and data structures.
+Aplikasi Flutter yang mendemonstrasikan cara menampilkan informasi restoran dan item menu menggunakan ListView dan struktur data.
 
-## Features
+## Fitur
 
-- Display restaurant information (name, year founded, owner, address, phone)
-- Show business status (open/closed)
-- Display food menu items with prices
-- Display beverage menu with prices
-- Dynamic list rendering using ListView.builder
+- Tampilkan informasi restoran (nama, tahun berdiri, pemilik, alamat, telepon)
+- Tampilkan status bisnis (buka/tutup)
+- Tampilkan item menu makanan dengan harga
+- Tampilkan menu minuman dengan harga
+- Rendering daftar dinamis menggunakan ListView.builder
 
-## Project Structure
+## Struktur Proyek
 
 ```
 lib/
-└── main.dart          # Main application with restaurant data display
+└── main.dart          # Aplikasi utama dengan tampilan data restoran
 ```
 
-## Getting Started
+## Memulai
 
-### Prerequisites
-- Flutter SDK installed (v3.0 or higher)
-- Dart SDK included with Flutter
+### Prasyarat
+- Flutter SDK terpasang (v3.0 atau lebih tinggi)
+- Dart SDK disertakan dengan Flutter
 
-### Installation & Setup
+### Setup & Instalasi
 
-1. **Clone the repository:**
+1. **Clone repository:**
    ```bash
    git clone <repository-url>
    cd restaurant_list
    ```
 
-2. **Install dependencies:**
+2. **Install dependensi:**
    ```bash
    flutter pub get
    ```
 
-3. **Run the application:**
+3. **Jalankan aplikasi:**
    ```bash
    flutter run
    ```
 
-## Restaurant Data
+## Data Restoran
 
 **Rifqi Seafood**
-- **Year Founded:** 2000
-- **Owner:** Rifqi Eko Hardianto
-- **Address:** Jl. Bhayangkara, Jakarta
-- **Phone:** 0812345678
-- **Status:** Open
+- **Tahun Berdiri:** 2000
+- **Pemilik:** Rifqi Eko Hardianto
+- **Alamat:** Jl. Bhayangkara, Jakarta
+- **Telepon:** 0812345678
+- **Status:** Buka
 
 ### Menu
 
-**Food:**
+**Makanan:**
 - Kepiting Rebus (40rb)
 - Nasi Goreng (20rb)
 - Udang Asam Manis (50rb)
 - Sate Cumi (30rb)
 
-**Beverages:**
+**Minuman:**
 - Es Jeruk (5rb)
 - Es Kelapa (10rb)
 - Es Teh (3rb)
 
-## Code Example
+## Contoh Kode
 
 ```dart
 ListView.builder(
@@ -79,18 +79,18 @@ ListView.builder(
 )
 ```
 
-## Technologies Used
+## Teknologi Digunakan
 
-- **Flutter** - UI framework
-- **Dart** - Programming language
-- **ListView.builder** - Efficient list rendering
+- **Flutter** - Framework UI
+- **Dart** - Bahasa pemrograman
+- **ListView.builder** - Rendering daftar efisien
 
-## Resources
+## Sumber Daya
 
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [ListView Widget](https://api.flutter.dev/flutter/widgets/ListView-class.html)
-- [ListTile Widget](https://api.flutter.dev/flutter/material/ListTile-class.html)
+- [Dokumentasi Flutter](https://docs.flutter.dev/)
+- [Widget ListView](https://api.flutter.dev/flutter/widgets/ListView-class.html)
+- [Widget ListTile](https://api.flutter.dev/flutter/material/ListTile-class.html)
 
-## License
+## Lisensi
 
-This project is open source.
+Proyek ini bersifat open source.
